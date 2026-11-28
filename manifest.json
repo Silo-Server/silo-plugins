@@ -2141,7 +2141,7 @@
     {
       "manifest": {
         "plugin_id": "silo.watchprovider.mdblist",
-        "version": "0.3.2",
+        "version": "0.4.0",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -2216,7 +2216,7 @@
         "presentation": {
           "display_name": "MDBList Watch Provider",
           "summary": "Sync Silo watch history, watchlists, favorites, and ratings with MDBList.",
-          "description_markdown": "Imports and exports movie and episode watch history, imports resume progress, syncs the MDBList watchlist in its own order, can keep movie and series favorites in a private MDBList list named Silo Favorites when Sync favorites is turned on, syncs movie and series ratings in both directions, and forwards live playback start, pause, and stop events.",
+          "description_markdown": "Imports and exports movie and episode watch history, imports resume progress, syncs the MDBList watchlist in its own order, can keep movie and series favorites in a private MDBList list named Silo Favorites when Sync favorites is turned on, syncs movie and series ratings in both directions, forwards live playback start, pause, and stop events, and lets Silo collections follow the account's MDBList lists, private ones included.",
           "setup_markdown": "Each Silo profile connects with its own MDBList API key, created on the API page of your [MDBList preferences](https://mdblist.com/preferences/#api). The plugin needs no server-wide settings.\n\nMDBList's free tier allows 1,000 requests a day. The plugin paces requests to about one a second per key, and when MDBList reports the limit, Silo waits before the next sync.",
           "homepage_url": "https://mdblist.com",
           "source_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist",
@@ -2228,32 +2228,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.3.2/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.3.2/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.3.2/plugin-darwin-arm64",
-          "checksum": "b0a46bd598c9b8c28d60201282e4e02cc642e54130cc252ab3b97443c266c750"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin-darwin-arm64",
+          "checksum": "12ff0f65907c1001105ecd5785484a7738ef44211c2b09db1e9d5790262e9c32"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.3.2/plugin-freebsd-amd64",
-          "checksum": "f18999217e8f69298dd4175761394be6efac470e147c0b286d14052551768294"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin-freebsd-amd64",
+          "checksum": "59357de47989ffa15d94454cce68e1d3cff0283ad4741b9df5a79c608fe0aa96"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.3.2/plugin-freebsd-arm64",
-          "checksum": "ae8672cb7f5a3d2ba5d64cb6a256d19347548c8eada948562bf5f4e46730c948"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin-freebsd-arm64",
+          "checksum": "b02f3f2a435120a34156978e3a5832c4ecd38e420ed6b940ff74eca8c6784349"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.3.2/plugin-linux-amd64",
-          "checksum": "fa80aa5bb2eabb6ed0e70c250531413a6bcc88509c445ad571f78b13393ee5d2"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin-linux-amd64",
+          "checksum": "0cdd481de214ab6554a86cfa79da954b3835a41a637187487401ccb42203e248"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.3.2/plugin-linux-arm64",
-          "checksum": "d2f5f348a86c1160cd1fc9543817643b444ced98d0be23656090937ceacf67fe"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin-linux-arm64",
+          "checksum": "2389135f4b000b3143e97f4768580fa66b4e91a41215905d42282863e811bcc6"
         }
       },
-      "tag": "v0.3.2",
-      "source_commit": "b81f921150c6b71dc557a89700edb5d309572f15"
+      "tag": "v0.4.0",
+      "source_commit": "85ab03bcb70e3942ecbac4fecd28e4d47c929127"
     },
     {
       "manifest": {
