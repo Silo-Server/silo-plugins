@@ -639,7 +639,7 @@
     {
       "manifest": {
         "plugin_id": "silo.auth.oidc",
-        "version": "0.2.0",
+        "version": "0.3.0",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -670,7 +670,8 @@
             "display_name": "Single sign-on",
             "description": "Sign in with an OpenID Connect provider.",
             "metadata": {
-              "connection_test": true
+              "connection_test": true,
+              "group_membership": true
             },
             "auth_modes": [
               "oauth2"
@@ -1058,32 +1059,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-auth-oidc",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.2.0/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.2.0/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.3.0/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.3.0/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.2.0/plugin-darwin-arm64",
-          "checksum": "7398595aea6c4c2fffe2ed4ebbce295f00df721d2bcb7800a6ef0c16a01b26ee"
+          "url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.3.0/plugin-darwin-arm64",
+          "checksum": "0555effcc5b9543d85e2657011a49ecf82eba8cad1949804e2684cc04b5d1409"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.2.0/plugin-freebsd-amd64",
-          "checksum": "3c1569873ebb6f8fd850a9f3646dc1a86db652f45121ab87f42f5dad6eddbba0"
+          "url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.3.0/plugin-freebsd-amd64",
+          "checksum": "f8818391ab02e66b554bd3e15d0c2f0e1e5ba92147a546db00f24b2156effdcd"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.2.0/plugin-freebsd-arm64",
-          "checksum": "91f7cf3e107186b6e4ace0f28a37d3df33f219bc2f09db0af4e306b9d5f4aac4"
+          "url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.3.0/plugin-freebsd-arm64",
+          "checksum": "5460d3a6e8df398eaa338b8539826085771562b075c467c6989e751f246c04a0"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.2.0/plugin-linux-amd64",
-          "checksum": "6bd6fc68691445624006d64517e9e5029ce3dd7745f3aab7637fb37b22d0a902"
+          "url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.3.0/plugin-linux-amd64",
+          "checksum": "ae7ca05336e4cf2f32abd6618b7b4eea5b0d5f95b76db0b0b7ea349dd21b425e"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.2.0/plugin-linux-arm64",
-          "checksum": "df499dbf687c97dc2ae501d417e8dd245a933b0d0bd3296f0e18981d8d203421"
+          "url": "https://github.com/Silo-Server/silo-plugin-auth-oidc/releases/download/v0.3.0/plugin-linux-arm64",
+          "checksum": "1c844b90c678922439f0e21b68dc9d195928a237b258c0cf8ccb99f2f08a2a19"
         }
       },
-      "tag": "v0.2.0",
-      "source_commit": "7c9aad8d2afd4a2e6680036172f948a524292686"
+      "tag": "v0.3.0",
+      "source_commit": "1d020db081b6254ee4269f3b985fc4b504faab71"
     },
     {
       "manifest": {
