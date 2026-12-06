@@ -175,7 +175,7 @@
     {
       "manifest": {
         "plugin_id": "silo.auth.ldap",
-        "version": "0.1.2",
+        "version": "0.2.0",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -206,7 +206,8 @@
             "display_name": "LDAP",
             "description": "Username and password sign-in against an LDAP directory.",
             "metadata": {
-              "connection_test": true
+              "connection_test": true,
+              "group_membership": true
             },
             "auth_modes": [
               "password"
@@ -609,32 +610,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-auth-ldap",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.1.2/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.1.2/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.2.0/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.2.0/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.1.2/plugin-darwin-arm64",
-          "checksum": "af0a7eb5bd26776bdf0be32651ee594f5fe6e44f08dc0eb8842bcf3a84e71c56"
+          "url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.2.0/plugin-darwin-arm64",
+          "checksum": "2547282e110431a0647bcb2c9fa970b9a1450703d3f27e31966d6e1704c5c366"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.1.2/plugin-freebsd-amd64",
-          "checksum": "7eeb1cf9590f7e6a15f68c31e19ea674898e0c69a0bd8e9383194a0eed6aa250"
+          "url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.2.0/plugin-freebsd-amd64",
+          "checksum": "a22ff20048753466d730f6f30b0c66cf7a79321cc38d7681ed0242da99b77c9d"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.1.2/plugin-freebsd-arm64",
-          "checksum": "0740f3c8c85c9aa8180ad39cdb2467ce3850c0c57b74afc305c425048a523802"
+          "url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.2.0/plugin-freebsd-arm64",
+          "checksum": "3ce2403545b7de052cea3a7cc3b40d5c8221cee69027bc7acb910bd55e17f3ea"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.1.2/plugin-linux-amd64",
-          "checksum": "92d08b5c5f5a28f971616bb8cb49a21615b19ed2c6c418f3e29672aad7115aed"
+          "url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.2.0/plugin-linux-amd64",
+          "checksum": "38cf278d9e1f95ffb9d6dd188797ca0f772640824a3d876a516679ded7a7be3d"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.1.2/plugin-linux-arm64",
-          "checksum": "906e698d58de8c8c0b9e846167c7cf8c1eaffcb18667ed646c206b298a15db64"
+          "url": "https://github.com/Silo-Server/silo-plugin-auth-ldap/releases/download/v0.2.0/plugin-linux-arm64",
+          "checksum": "59260ae7a4578c7760b6703284c4dd0ec4394b116dab652428abeb7d5409830d"
         }
       },
-      "tag": "v0.1.2",
-      "source_commit": "a9fadabe1f5d5dc0c5d3dd591d145e864d02e651"
+      "tag": "v0.2.0",
+      "source_commit": "915ce6bd7fb5bbf400e3c5edd842f737f29a65a4"
     },
     {
       "manifest": {
