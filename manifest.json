@@ -1729,7 +1729,7 @@
     {
       "manifest": {
         "plugin_id": "silo.theintrodb",
-        "version": "0.3.0",
+        "version": "0.3.1",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -1799,32 +1799,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.0/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.0/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.1/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.1/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.0/plugin-darwin-arm64",
-          "checksum": "aa87cc376e149b820fc521fab88f5e050d36191948ef91233df0c74d920433e6"
+          "url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.1/plugin-darwin-arm64",
+          "checksum": "1efddf7378c38c6ea1495cb01f4419421ef350e713878a0c210aa4a38cdc72b6"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.0/plugin-freebsd-amd64",
-          "checksum": "2ed4b1933e9cf103769400d5e6c630a5070a54fc2769fad6412aef9c84a4be1e"
+          "url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.1/plugin-freebsd-amd64",
+          "checksum": "7e38d7716ae80f183bcb315d5841d33c34c104410f3df461c5c638bc4643b121"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.0/plugin-freebsd-arm64",
-          "checksum": "7e3e6cfb7f774033fab01e6f14829be9325e6c74c2b166b0c0d4133fb834b9e6"
+          "url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.1/plugin-freebsd-arm64",
+          "checksum": "7740154b07ea57e042552f433458a690bd78d27087252506d4df3ebd0e02bf8d"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.0/plugin-linux-amd64",
-          "checksum": "f526d41d78e6dbd81ad4fe47b53ab4219df53faceb81754d0598fd44a8f1e3a4"
+          "url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.1/plugin-linux-amd64",
+          "checksum": "a8a9ca5ec650ae76255866c2464b1cce59bdc2f5bbb9cd45b3aabf1aa90bcbd1"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.0/plugin-linux-arm64",
-          "checksum": "d4b9e5e9cc4e490c68d8ac801dcb18a67a9d11d4cb4f18cbfa53965ef1af69d8"
+          "url": "https://github.com/Silo-Server/silo-plugin-markers-theintrodb/releases/download/v0.3.1/plugin-linux-arm64",
+          "checksum": "c813ad17548c9ade23526722bbca0b66bdbb4189c7db0541cd6ac3910931e0ae"
         }
       },
-      "tag": "v0.3.0",
-      "source_commit": "7d4981e10f464eb00916994cad9b7eb3b5276d6f"
+      "tag": "v0.3.1",
+      "source_commit": "29596a18f030bfc8e0ab21504c6c7470755ccd6c"
     },
     {
       "manifest": {
