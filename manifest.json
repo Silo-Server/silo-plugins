@@ -2145,7 +2145,7 @@
     {
       "manifest": {
         "plugin_id": "silo.watchprovider.mdblist",
-        "version": "0.4.0",
+        "version": "0.4.1",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -2212,7 +2212,8 @@
                   "type": 1,
                   "default_value": false
                 }
-              ]
+              ],
+              "provides_custom_lists": true
             }
           }
         ],
@@ -2232,32 +2233,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.1/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.1/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin-darwin-arm64",
-          "checksum": "12ff0f65907c1001105ecd5785484a7738ef44211c2b09db1e9d5790262e9c32"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.1/plugin-darwin-arm64",
+          "checksum": "160a0784f03f5fcfe21b62a46a0ce7247aefb4b6c271f841f89624ba284449b2"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin-freebsd-amd64",
-          "checksum": "59357de47989ffa15d94454cce68e1d3cff0283ad4741b9df5a79c608fe0aa96"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.1/plugin-freebsd-amd64",
+          "checksum": "fd483cd8f0ee227abd46e48d07e13a66c5e7fdd582f0b39f5b3246113d764fba"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin-freebsd-arm64",
-          "checksum": "b02f3f2a435120a34156978e3a5832c4ecd38e420ed6b940ff74eca8c6784349"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.1/plugin-freebsd-arm64",
+          "checksum": "c3823c2d8291ceb646149dbd01f0c040d412c6ab6d262b7e8a08a38e0b978f7e"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin-linux-amd64",
-          "checksum": "0cdd481de214ab6554a86cfa79da954b3835a41a637187487401ccb42203e248"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.1/plugin-linux-amd64",
+          "checksum": "9ece29fd958732c76101a7fd982b6341f077a53118a315be702d0b23af3d01f8"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.0/plugin-linux-arm64",
-          "checksum": "2389135f4b000b3143e97f4768580fa66b4e91a41215905d42282863e811bcc6"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-mdblist/releases/download/v0.4.1/plugin-linux-arm64",
+          "checksum": "b63fce4928e1c66073ffd2019de03ffaad494668884ba305f6cad31977c8ff88"
         }
       },
-      "tag": "v0.4.0",
-      "source_commit": "85ab03bcb70e3942ecbac4fecd28e4d47c929127"
+      "tag": "v0.4.1",
+      "source_commit": "4c62be4e09bd1e98dff1c79261c1d41f4c2f7b55"
     },
     {
       "manifest": {
