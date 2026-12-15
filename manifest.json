@@ -1927,7 +1927,7 @@
     {
       "manifest": {
         "plugin_id": "silo.tvdb",
-        "version": "1.6.2",
+        "version": "1.6.3",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -1994,32 +1994,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.2/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.2/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.3/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.3/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.2/plugin-darwin-arm64",
-          "checksum": "443e3eb339513ef364614e89a9324886dbe96e7178ec09ac24245f9b11ebaf88"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.3/plugin-darwin-arm64",
+          "checksum": "769be9635ce4f73f428cd7fc7fe0132bb9ef1659c04803ae3dc1bd8fe8225f7f"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.2/plugin-freebsd-amd64",
-          "checksum": "f44e23c8dbd69765b82c758bbf4f99b6908d5d3f94f32c1693401f3b2730d314"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.3/plugin-freebsd-amd64",
+          "checksum": "b3738b016e7ea0b005f530382526bc4a1f3e8d83b76ce1a6c5f0884ee1552bfc"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.2/plugin-freebsd-arm64",
-          "checksum": "e4674e8b7713a17cbc1a05252bb6de8f6ad3be87f1dce26279e0e9c6939847f7"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.3/plugin-freebsd-arm64",
+          "checksum": "a07531644ace61aad547ac1da4a6b12479f26a33d3931c60671f515b912687e2"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.2/plugin-linux-amd64",
-          "checksum": "580c92b6f1abaed80f1610ce093781eb448ce2902c27b38d2cbe2790dbdd26a3"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.3/plugin-linux-amd64",
+          "checksum": "a7a58d138d173ae9889e84b13e5ceabdaa25628a3285fad32be357315f3796cb"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.2/plugin-linux-arm64",
-          "checksum": "f9e204c2a8c500f1eb49540d0a4eff594873cb59788e6bd50087eeda019831fc"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tvdb/releases/download/v1.6.3/plugin-linux-arm64",
+          "checksum": "b892e47ec6edd5e09b7440165521bfc4b84775301fabaa81dded95627ab344a4"
         }
       },
-      "tag": "v1.6.2",
-      "source_commit": "ae1893e4a613a8b11cbf8aacc2e2908f6542eba5"
+      "tag": "v1.6.3",
+      "source_commit": "da472bf23d6b810843cf3874c97d428d86731e57"
     },
     {
       "manifest": {
