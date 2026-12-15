@@ -1,0 +1,111 @@
+{
+  "manifest": {
+    "plugin_id": "silo.sportarr",
+    "version": "1.0.7",
+    "silo_api_version": "v1",
+    "supported_platforms": [
+      {
+        "os": "darwin",
+        "arch": "arm64"
+      },
+      {
+        "os": "freebsd",
+        "arch": "amd64"
+      },
+      {
+        "os": "freebsd",
+        "arch": "arm64"
+      },
+      {
+        "os": "linux",
+        "arch": "amd64"
+      },
+      {
+        "os": "linux",
+        "arch": "arm64"
+      }
+    ],
+    "capabilities": [
+      {
+        "type": "metadata_provider.v1",
+        "id": "sportarr",
+        "display_name": "Sportarr",
+        "description": "Sportarr — metadata for sports leagues as TV shows.",
+        "metadata": {
+          "default_enabled": false,
+          "default_priority": {
+            "episode": 50,
+            "season": 50,
+            "series": 50
+          }
+        }
+      }
+    ],
+    "global_config_schema": [
+      {
+        "key": "sportarr",
+        "title": "Sportarr",
+        "description": "Configure Sportarr API access",
+        "json_schema": "{\"type\":\"object\",\"properties\":{\"base_url\":{\"type\":\"string\"},\"api_key\":{\"type\":\"string\"}},\"additionalProperties\":false}",
+        "admin_form": {
+          "fields": [
+            {
+              "key": "base_url",
+              "label": "Base URL",
+              "description": "Sportarr instance URL. Defaults to https://sportarr.net if left empty.",
+              "control": 1,
+              "placeholder": "https://sportarr.net"
+            },
+            {
+              "key": "api_key",
+              "label": "API Key",
+              "description": "API key for protected image endpoints on a self-hosted Sportarr instance.",
+              "control": 3,
+              "secret": true
+            }
+          ]
+        }
+      }
+    ],
+    "presentation": {
+      "display_name": "Sportarr Metadata",
+      "summary": "Build sports libraries from Sportarr league, season, and event metadata.",
+      "description_markdown": "Maps Sportarr leagues to series, seasons to seasons, and events to episodes so sports libraries behave like familiar TV libraries in Silo. The provider is installed disabled by default so administrators can opt in where it fits their library layout.",
+      "setup_markdown": "Install the plugin, configure the Sportarr base URL if you do not use `https://sportarr.net`, and add the instance API key when its protected image API is enabled. Then enable **Sportarr Metadata** in the metadata provider chain for the relevant sports library.",
+      "homepage_url": "https://sportarr.net",
+      "source_url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr",
+      "support_url": "https://github.com/Silo-Server/silo-server/issues",
+      "changelog_url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases",
+      "publisher_name": "Silo",
+      "publisher_url": "https://github.com/Silo-Server",
+      "license_spdx": "AGPL-3.0-or-later"
+    }
+  },
+  "repo_url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr",
+  "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/checksums.txt",
+  "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin.sigstore.json",
+  "binaries": {
+    "darwin/arm64": {
+      "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin-darwin-arm64",
+      "checksum": "800c595a08779ac3783570d5ab2df6488ab25a5ad22eb4e418b7e6b198e6228a"
+    },
+    "freebsd/amd64": {
+      "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin-freebsd-amd64",
+      "checksum": "17b96ebf026a1cf26f962d66a1504f8b62608ae60d7ba4b0b9d0e327773bfec5"
+    },
+    "freebsd/arm64": {
+      "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin-freebsd-arm64",
+      "checksum": "8e71b884735b096d7cb1d6aad7e62664cb3adb9b0ee9b8f1e87812db47e4eeb3"
+    },
+    "linux/amd64": {
+      "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin-linux-amd64",
+      "checksum": "a050697720708a4eb6669243e83cba28acf3b2652be44dfd905c95556df3acf8"
+    },
+    "linux/arm64": {
+      "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin-linux-arm64",
+      "checksum": "2339cd601d05d77066a727439309fbee6fdab039b1a27d341a13dd3fd57bf88d"
+    }
+  },
+  "tag": "v1.0.7",
+  "source_commit": "073d7681bb842017e2616e673c1a75599cac0fb2"
+}

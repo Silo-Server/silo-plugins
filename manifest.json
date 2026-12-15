@@ -1618,7 +1618,7 @@
     {
       "manifest": {
         "plugin_id": "silo.sportarr",
-        "version": "1.0.6",
+        "version": "1.0.7",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -1699,32 +1699,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.6/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.6/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.6/plugin-darwin-arm64",
-          "checksum": "7623bff26840ce784609e958c6716884186528d675f4f9ae348375d61faa248c"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin-darwin-arm64",
+          "checksum": "800c595a08779ac3783570d5ab2df6488ab25a5ad22eb4e418b7e6b198e6228a"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.6/plugin-freebsd-amd64",
-          "checksum": "2d5cd3268873dab86faf552e4b1f3ca2b2e466296d8076f4ae873c63bbd4bd5e"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin-freebsd-amd64",
+          "checksum": "17b96ebf026a1cf26f962d66a1504f8b62608ae60d7ba4b0b9d0e327773bfec5"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.6/plugin-freebsd-arm64",
-          "checksum": "820e940ffafb14358062d3ea57c359e13744aecef9b98b1eb06edba2e76d4f59"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin-freebsd-arm64",
+          "checksum": "8e71b884735b096d7cb1d6aad7e62664cb3adb9b0ee9b8f1e87812db47e4eeb3"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.6/plugin-linux-amd64",
-          "checksum": "0283fbc9c6db40ee77b7a35233d20f883713e5ec514dd46ed415ccf11468ee63"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin-linux-amd64",
+          "checksum": "a050697720708a4eb6669243e83cba28acf3b2652be44dfd905c95556df3acf8"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.6/plugin-linux-arm64",
-          "checksum": "113f2fac860e9d0cb80b770e9bd88d048436ac0db3c9a3fd431816c68db87024"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-sportarr/releases/download/v1.0.7/plugin-linux-arm64",
+          "checksum": "2339cd601d05d77066a727439309fbee6fdab039b1a27d341a13dd3fd57bf88d"
         }
       },
-      "tag": "v1.0.6",
-      "source_commit": "1aea625b5338ecf144feb6b1efdf10f3629f8d0c"
+      "tag": "v1.0.7",
+      "source_commit": "073d7681bb842017e2616e673c1a75599cac0fb2"
     },
     {
       "manifest": {
