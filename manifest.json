@@ -1326,7 +1326,7 @@
     {
       "manifest": {
         "plugin_id": "silo.manga-metadata",
-        "version": "0.1.3",
+        "version": "0.1.4",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -1457,32 +1457,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-metadata-manga",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.3/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.3/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.4/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.4/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.3/plugin-darwin-arm64",
-          "checksum": "23c6a42162be6ff2f2a6d74dd4176e8f2386b8cd62ff6fa500af24d20793922c"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.4/plugin-darwin-arm64",
+          "checksum": "db4f8aa404b294d54b8b1d793117e07cbc1062a94754f183fa13404a20a99c37"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.3/plugin-freebsd-amd64",
-          "checksum": "d11567ac44fe26105f3d224076aefa9c1ddd97e9a0814be3c032e459ce955ea4"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.4/plugin-freebsd-amd64",
+          "checksum": "a13a751c2c25bc64605ba295f9fe5fae3fa2ee078d196e3f3af6fc65afd37058"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.3/plugin-freebsd-arm64",
-          "checksum": "b464b739a3ac29c4e8db5488be8a1f421da708f64cca13516734421e5ef43a93"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.4/plugin-freebsd-arm64",
+          "checksum": "19f170103c9b20868518452ba057c870a399e75036677570b15fa04bb9bfc9f4"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.3/plugin-linux-amd64",
-          "checksum": "d280d38711eb913475d6de9cc6b57bffeccc6bf8b363e042240abe96de08084c"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.4/plugin-linux-amd64",
+          "checksum": "3c079d3fe635ee6b6ac8aa6679862663dc0719ff7736e1f6708606cdfe1c8200"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.3/plugin-linux-arm64",
-          "checksum": "0775bf39d1768c58d9c9d7429dde35728cf3d35c78d44331ae124db8548fa4ce"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-manga/releases/download/v0.1.4/plugin-linux-arm64",
+          "checksum": "f0158ad3de6b399a61cc3e541370a935e7a7ae778f3ab52095bc4678881a2f04"
         }
       },
-      "tag": "v0.1.3",
-      "source_commit": "4297926c41b78c9ada959ad71f93a37ba6657846"
+      "tag": "v0.1.4",
+      "source_commit": "4d1744b298c71b18adae09bd666dcec23406b3b6"
     },
     {
       "manifest": {
