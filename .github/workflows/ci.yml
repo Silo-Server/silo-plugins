@@ -9,5 +9,3 @@ permissions:
 jobs:
   ci:
     uses: Silo-Server/silo-plugins/.github/workflows/trusted-linux-ci.yml@main
-    with:
-      self_hosted: false
