@@ -2263,7 +2263,7 @@
     {
       "manifest": {
         "plugin_id": "silo.watchprovider.simkl",
-        "version": "0.5.2",
+        "version": "0.5.3",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -2377,32 +2377,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.2/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.2/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.3/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.3/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.2/plugin-darwin-arm64",
-          "checksum": "1fc3743d0aa7d68495d6da81f19ffea0637a6095ce4217533d89b3d4817e90ca"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.3/plugin-darwin-arm64",
+          "checksum": "e7319b78935a93e1525cf77e36b99c72ba398bc346201c586ec1c38b4a85a714"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.2/plugin-freebsd-amd64",
-          "checksum": "e896d92eb6494f3f317e754af84e373a2531a58d94fdaa5faaa886b3bf6cd6d1"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.3/plugin-freebsd-amd64",
+          "checksum": "768480aadef995504461fedb2a5ae9c26584477b8abe1097884ffbc412725472"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.2/plugin-freebsd-arm64",
-          "checksum": "fbbc1be8e4ac24417e700090a7f09a6ddcceb19074b1a2703c0f53d71fb6a482"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.3/plugin-freebsd-arm64",
+          "checksum": "d6bbc5b9388aea96579b8bca7d09a417a98896373c887ebe68344e7d39519dc7"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.2/plugin-linux-amd64",
-          "checksum": "5740ff30a946a8b339058c0a543bb3492f5a597fcd8087934206c2da3b572cf8"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.3/plugin-linux-amd64",
+          "checksum": "1d819203508908d4674187ec552da55b0afb8a37d8f32b976688dff5d5c24fbf"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.2/plugin-linux-arm64",
-          "checksum": "3e34116bf49f2826b3804959d036928c3dd11ffed72dd7cead3d62be6272e344"
+          "url": "https://github.com/Silo-Server/silo-plugin-watchprovider-simkl/releases/download/v0.5.3/plugin-linux-arm64",
+          "checksum": "8293f2259952419008b0493eecffc4fbb5b26a9120597481efb6009ac981357c"
         }
       },
-      "tag": "v0.5.2",
-      "source_commit": "54677c93202ef0282f917da5e1c6d743e0b8facc"
+      "tag": "v0.5.3",
+      "source_commit": "d3a3b0c74d11afd7c3efe41a49106ff2691631b5"
     }
   ]
 }
