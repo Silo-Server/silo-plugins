@@ -1829,7 +1829,7 @@
     {
       "manifest": {
         "plugin_id": "silo.tmdb",
-        "version": "1.2.32",
+        "version": "1.2.33",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -1897,32 +1897,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.32/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.32/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.33/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.33/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.32/plugin-darwin-arm64",
-          "checksum": "a67cf9221a40d841f8851283d677e3f7643fae193c4854e172e6e0b44dc15f3b"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.33/plugin-darwin-arm64",
+          "checksum": "eb16fea2f5c176b04d6a927568d85a0f51141d38e5c98a3c0ef1451723f9fa99"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.32/plugin-freebsd-amd64",
-          "checksum": "93b873fd0a0ab7259a751dac8cd485dee47f70e2b6f00b5134e6cdaf3566b116"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.33/plugin-freebsd-amd64",
+          "checksum": "246b10b31cfaafe6349f4acb7c955e04e64fefcf06921c6eff36287a7166495f"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.32/plugin-freebsd-arm64",
-          "checksum": "d4435ce3561a628c341d97d1294be88be0413e7e27911453a2b24c88dc56e1d1"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.33/plugin-freebsd-arm64",
+          "checksum": "f06f9241f157aafa863f4ca64d6b228bac56feddbf98971421104a8b1327d493"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.32/plugin-linux-amd64",
-          "checksum": "52f0e8675328ae76c0ffc3779aeaf01c5891c1973f0c3387ca21a398b6201ce4"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.33/plugin-linux-amd64",
+          "checksum": "9454796b427a53879c35270d0799640a6fea3e8d12f9f33945ed882ada478464"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.32/plugin-linux-arm64",
-          "checksum": "d53a1c9e26722c68768ccbef94edccc5502868aba84cb606feb2762a7de5b526"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-tmdb/releases/download/v1.2.33/plugin-linux-arm64",
+          "checksum": "be2aed0d5ceab29bd12c1302df79408944cf4daf88ab8625e747c849a3ee26e3"
         }
       },
-      "tag": "v1.2.32",
-      "source_commit": "d3559f4b2c6be4763cde666876da086432c7233f"
+      "tag": "v1.2.33",
+      "source_commit": "aebb10ed5728fc6ce9ee6d545943c6316281bf6b"
     },
     {
       "manifest": {
