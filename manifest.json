@@ -1167,7 +1167,7 @@
     {
       "manifest": {
         "plugin_id": "silo.ebook-metadata",
-        "version": "0.1.5",
+        "version": "0.1.6",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -1296,32 +1296,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.5/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.5/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.6/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.6/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.5/plugin-darwin-arm64",
-          "checksum": "73076ba19b93f6ef72e071a3bc42c68877187264906631a1463ffc71123c4809"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.6/plugin-darwin-arm64",
+          "checksum": "4c541717f01d214214871d514dfa0cef3f1d7e22fed6664b8b3fbac173c315af"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.5/plugin-freebsd-amd64",
-          "checksum": "5a7cfb49b602e2548bbb708912e9dffec169aa7b7ac74f9730aaadca437a6661"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.6/plugin-freebsd-amd64",
+          "checksum": "d051f7d4c00792e38a699f55b67677d8340d9751063a42caed3490e8ffe91c82"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.5/plugin-freebsd-arm64",
-          "checksum": "c27db97ebd553e1f2f9d0d1ed9bff35cb2d3dfac38221a5cbba626da309c4771"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.6/plugin-freebsd-arm64",
+          "checksum": "71cf2f64f3a004d75766eefd5f636531dc59f5b1c94d296ccb974a45472ba998"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.5/plugin-linux-amd64",
-          "checksum": "b78a864b7532882a47c19859652c748319bd00926bdc032d5a92d31d5bdac36e"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.6/plugin-linux-amd64",
+          "checksum": "eb2fdb450507500d558ef80f7db60ffcd40e132ed87bf328e1795ff88d271cef"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.5/plugin-linux-arm64",
-          "checksum": "810416a89fe507e7910733fe92b6495f303eb99684c435068fc4b8fb02e8b385"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-ebook/releases/download/v0.1.6/plugin-linux-arm64",
+          "checksum": "5019ea41771895d35d0397df643faf93adefbfdd3cf130f7126200e4fe4a36dc"
         }
       },
-      "tag": "v0.1.5",
-      "source_commit": "24ef066a46378c49b3171034138565096775e3e5"
+      "tag": "v0.1.6",
+      "source_commit": "40a188569002cb7a243ac20cbaad29aba2a79e4b"
     },
     {
       "manifest": {
