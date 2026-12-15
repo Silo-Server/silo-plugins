@@ -3,7 +3,7 @@
     {
       "manifest": {
         "plugin_id": "silo.audiobook-metadata",
-        "version": "0.1.11",
+        "version": "0.1.12",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -145,32 +145,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.11/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.11/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.12/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.12/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.11/plugin-darwin-arm64",
-          "checksum": "1b880d9732644a47b668913e9cbe0aa0acaf4252554e9857ebcb1cae5220b09e"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.12/plugin-darwin-arm64",
+          "checksum": "a6a4a64e8b432b8ac6e00b630cf29a7fc08dded6740559f1d796c0cb8a13780d"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.11/plugin-freebsd-amd64",
-          "checksum": "e12fa72b399121bb165c58d948a4875093ed91fedfb7899a3dafa9280e3087c8"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.12/plugin-freebsd-amd64",
+          "checksum": "aedebf0033aafdf0deb73ca49962b47825c75c5dcf7f13221b879f5e760e9d2c"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.11/plugin-freebsd-arm64",
-          "checksum": "03c35252283adeb10b0b9322ebe85029576ddd0654b30f8a707f39ff05a3e69b"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.12/plugin-freebsd-arm64",
+          "checksum": "1864694a2622916640a6c5641097748f8ea346df29fcf43729bb795b433b02e8"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.11/plugin-linux-amd64",
-          "checksum": "2286c1c9936f72b08d6453e987853726e5dc11412d29c0bf97d61f2657b85e81"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.12/plugin-linux-amd64",
+          "checksum": "260f605754b1e860d30d427b0be49aa49cf8a7e87d57b96218e61d29eedbfa06"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.11/plugin-linux-arm64",
-          "checksum": "7a325721c89a96e1f47406ad59d543e9eae00145d759675837d9a9fd7b1684a6"
+          "url": "https://github.com/Silo-Server/silo-plugin-metadata-audiobook/releases/download/v0.1.12/plugin-linux-arm64",
+          "checksum": "b0b39c50b1a0bc0d6a06c4a4d9835b1ea0a1425048cc03661a2649cb6d76fc78"
         }
       },
-      "tag": "v0.1.11",
-      "source_commit": "081d0d08f7ec317d268fb935738755916e3584f5"
+      "tag": "v0.1.12",
+      "source_commit": "e49d827c27ddc2eb155c079a2aeeac20d777eccf"
     },
     {
       "manifest": {
