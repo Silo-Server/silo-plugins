@@ -1090,7 +1090,7 @@
     {
       "manifest": {
         "plugin_id": "silo.autoscan.arr",
-        "version": "0.1.4",
+        "version": "0.1.5",
         "silo_api_version": "v1",
         "supported_platforms": [
           {
@@ -1137,32 +1137,32 @@
         }
       },
       "repo_url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr",
-      "checksums_url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.4/checksums.txt",
-      "bundle_url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.4/plugin.sigstore.json",
+      "checksums_url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.5/checksums.txt",
+      "bundle_url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.5/plugin.sigstore.json",
       "binaries": {
         "darwin/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.4/plugin-darwin-arm64",
-          "checksum": "d2c82787b49748861cc50d11afe1d931d1a4c365a207890c62a48e0c5f3d78c2"
+          "url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.5/plugin-darwin-arm64",
+          "checksum": "28fc7a159d91cba406dd8aedfd9ea375f244525ba68be617c8908077e63d2faa"
         },
         "freebsd/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.4/plugin-freebsd-amd64",
-          "checksum": "51645d4b44fc0bc786a092d2ec65145bf74bf830144efe5b687a82e6f544de80"
+          "url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.5/plugin-freebsd-amd64",
+          "checksum": "b3ff864567cce9e7b23009c827e174be6e48bab1bac3dd3d5329066868b2fc29"
         },
         "freebsd/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.4/plugin-freebsd-arm64",
-          "checksum": "fe1f270b438b4e343c707e09d0713a6ab9aec7c33193804c6cc89d4ed9bce2c2"
+          "url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.5/plugin-freebsd-arm64",
+          "checksum": "4d7b6c4789b461e61952d6423fc11ed2aa68b95cce7872eb82ab9f6962b34bb7"
         },
         "linux/amd64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.4/plugin-linux-amd64",
-          "checksum": "8356a6d0a2aa5c0eeeff0329df55f152870775c9182e92d02d0634ad9bd8a15e"
+          "url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.5/plugin-linux-amd64",
+          "checksum": "95af6e508f703604b2267930bdbaeece671cb1c04b7a8c6fcc4d22c5742e41fa"
         },
         "linux/arm64": {
-          "url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.4/plugin-linux-arm64",
-          "checksum": "96dce4c88d5c084d9f4cc5733b408d9e014ec40708b24c38961a23551135d89a"
+          "url": "https://github.com/Silo-Server/silo-plugin-autoscan-arr/releases/download/v0.1.5/plugin-linux-arm64",
+          "checksum": "783021ebb680b2deaad514e9c52b40bb500f959cd54a6bc07d6d72c6037de2bd"
         }
       },
-      "tag": "v0.1.4",
-      "source_commit": "52c6a7fbdc320b29343b8b1af58d923fb90d7654"
+      "tag": "v0.1.5",
+      "source_commit": "273d57a48a7c74566c87d964d911c84f0f1114b6"
     },
     {
       "manifest": {
