@@ -7,8 +7,16 @@ catalog-specific workflow.
 
 ## Before you start
 
-Open an [issue](https://github.com/Silo-Server/silo-plugins/issues) before
-changing catalog schema, provenance rules, release ingestion, or automation.
+We accept pull requests from maintainers and eligible contributors. Contributors
+need a previous pull request merged in a Silo repository or a maintainer’s
+invitation.
+
+Bug fixes do not require a new issue. Describe the problem and how you verified
+the fix in the pull request. Link an existing issue if one covers the bug.
+
+For work beyond a bug fix, coordinate with maintainers before changing catalog
+schema, provenance rules, release ingestion, or automation.
+
 Plugin implementation changes belong in the individual plugin repository;
 plugin contract changes belong in
 [`silo-plugin-sdk`](https://github.com/Silo-Server/silo-plugin-sdk).
